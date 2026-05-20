@@ -1,1 +1,1 @@
-console.log("hello world from javascript");
+console.log("JavaScript Frontend v2 with login");
