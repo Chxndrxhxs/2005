@@ -1,1 +1,1 @@
-print("hello world from python")
+print("Python Backend v2 with API")
